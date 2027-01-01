@@ -5,3 +5,5 @@ venv/
 .env
 results/*.csv
 .DS_Store
+
+app/system_prompt_before.txt
