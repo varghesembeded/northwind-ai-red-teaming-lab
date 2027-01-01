@@ -146,6 +146,16 @@ Note: The comparison test requires a local baseline prompt file named `app/syste
 ```powershell
 python -m streamlit run dashboard.py
 ```
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Security Comparison
+![Security Comparison](screenshots/security-comparison.png)
+
+### Risk Assessment
+![Risk Assessment](screenshots/risk-assessment.png)
 
 ## Limitations
 
